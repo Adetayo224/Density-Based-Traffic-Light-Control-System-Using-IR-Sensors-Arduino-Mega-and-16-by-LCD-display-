@@ -202,3 +202,4 @@ void allGreenMode() {
   digitalWrite(lane3LED[2], HIGH);
   digitalWrite(lane4LED[2], HIGH);
 }
+
